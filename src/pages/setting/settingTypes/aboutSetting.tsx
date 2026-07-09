@@ -13,10 +13,12 @@ import LinkText from "@/components/base/linkText";
 import useCheckUpdate from "@/hooks/useCheckUpdate.ts";
 import useOrientation from "@/hooks/useOrientation";
 import Divider from "@/components/base/divider";
+import { useI18N } from "@/core/i18n";
 
 export default function AboutSetting() {
     const checkAndShowResult = useCheckUpdate();
     const orientation = useOrientation();
+    const { t } = useI18N();
 
     return (
         <View
@@ -65,7 +67,7 @@ export default function AboutSetting() {
             <ScrollView
                 contentContainerStyle={style.scrollViewContainer}
                 style={style.scrollView}>
-                <ThemeText fontSize="title">Shukhra Music</ThemeText>
+                <ThemeText fontSize="title">{t("settings.aboutShukhraMusic")}</ThemeText>
                 <ThemeText style={style.content}>
                     本软件基于开源项目 MusicFree 二次修改，仅供个人学习和自用。
                 </ThemeText>

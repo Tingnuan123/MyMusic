@@ -37,7 +37,7 @@ const settingTypes: Record<
     },
     about: {
         title: `关于${deviceInfoModule.getApplicationName()}`,
-        i18nKey: "common.about",
+        i18nKey: "settings.aboutShukhraMusic",
         component: AboutSetting,
     },
 };
