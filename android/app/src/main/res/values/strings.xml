@@ -2,8 +2,8 @@
     <string name="app_name">Shukhra Music</string>
     <string name="expo_splash_screen_status_bar_translucent">true</string>
     <!-- rtnp channel id -->
-    <string name="rntp_temporary_channel_id">musicfree_temporary_channel</string>
+    <string name="rntp_temporary_channel_id">shukhra_music_temporary_channel</string>
     <!-- rtnp channel name -->
-    <string name="rntp_temporary_channel_name">musicfree_temporary_channel</string>
+    <string name="rntp_temporary_channel_name">Shukhra Music temporary channel</string>
     <string name="playback_channel_name">Shukhra Music</string>
 </resources>
