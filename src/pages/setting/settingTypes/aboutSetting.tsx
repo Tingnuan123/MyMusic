@@ -56,7 +56,7 @@ export default function AboutSetting() {
                     </ThemeText>
                     <ThemeText style={style.margin}>
                         小红书:{" "}
-                        <LinkText linkTo="https://www.xiaohongshu.com/user/profile/5ce6085200000000050213a6?xsec_token=YBqVNCKP4kpvphpU5sZI8WC93c5JINc3NhGtRBymgKvuo%3D&xsec_source=app_share&xhsshare=CopyLink&appuid=5ce6085200000000050213a6&apptime=1747275535&share_id=faef5820564a43be80e5b77da887e4b9&share_channel=copy_link">
+                        <LinkText linkTo="https://www.xiaohongshu.com/user/profile/5ce6085200000000050213a6">
                             一只猫头猫
                         </LinkText>
                     </ThemeText>
@@ -65,6 +65,24 @@ export default function AboutSetting() {
             <ScrollView
                 contentContainerStyle={style.scrollViewContainer}
                 style={style.scrollView}>
+                <ThemeText fontSize="title">Shukhra Music</ThemeText>
+                <ThemeText style={style.content}>
+                    本软件基于开源项目 MusicFree 二次修改，仅供个人学习和自用。
+                </ThemeText>
+                <ThemeText style={style.content}>
+                    原项目地址：{" "}
+                    <LinkText linkTo="https://github.com/maotoumao/MusicFree">
+                        https://github.com/maotoumao/MusicFree
+                    </LinkText>
+                </ThemeText>
+                <ThemeText style={style.content}>
+                    原项目协议：AGPL-3.0
+                </ThemeText>
+                <ThemeText style={style.content}>
+                    本软件不内置任何音乐版权内容，插件和音源请合法合规使用。
+                </ThemeText>
+                <Divider style={style.content} />
+
                 <ThemeText fontSize="title">开发者的话: </ThemeText>
                 <ThemeText style={style.content}>
                     软件作者是<ThemeText fontWeight="bold">猫头猫</ThemeText>

@@ -27,6 +27,9 @@ export default function NavBar() {
                     navigation?.openDrawer();
                 }}
             />
+            <ThemeText fontSize="title" fontWeight="bold" style={styles.title}>
+                {t("home.title")}
+            </ThemeText>
 
             <Pressable
                 style={[
@@ -82,5 +85,8 @@ const styles = StyleSheet.create({
     },
     menu: {
         marginLeft: rpx(24),
+    },
+    title: {
+        marginLeft: rpx(16),
     },
 });

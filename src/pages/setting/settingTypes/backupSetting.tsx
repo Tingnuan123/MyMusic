@@ -146,14 +146,14 @@ export default function BackupSetting() {
             password: password,
         });
 
-        if (!(await client.exists("/MusicFree/MusicFreeBackup.json"))) {
+        if (!(await client.exists("/ShukhraMusic/ShukhraMusicBackup.json"))) {
             Toast.warn(t("toast.backupFileNotFound"));
             return;
         }
 
         try {
             const resumeData = await client.getFileContents(
-                "/MusicFree/MusicFreeBackup.json",
+                "/ShukhraMusic/ShukhraMusicBackup.json",
                 {
                     format: "text",
                 },
@@ -184,12 +184,12 @@ export default function BackupSetting() {
             });
 
             const raw = Backup.backup();
-            if (!(await client.exists("/MusicFree"))) {
-                await client.createDirectory("/MusicFree");
+            if (!(await client.exists("/ShukhraMusic"))) {
+                await client.createDirectory("/ShukhraMusic");
             }
             // 临时文件
             await client.putFileContents(
-                "/MusicFree/MusicFreeBackup.json",
+                "/ShukhraMusic/ShukhraMusicBackup.json",
                 raw,
                 {
                     overwrite: true,

@@ -1,4 +1,4 @@
-package `fun`.upup.musicfree
+package com.shukhra.music
 import android.content.res.Configuration
 import expo.modules.ApplicationLifecycleDispatcher
 import expo.modules.ReactNativeHostWrapper
@@ -14,9 +14,9 @@ import com.facebook.react.defaults.DefaultReactHost.getDefaultReactHost
 import com.facebook.react.defaults.DefaultReactNativeHost
 import com.facebook.react.soloader.OpenSourceMergedSoMapping
 import com.facebook.soloader.SoLoader
-import `fun`.upup.musicfree.lyricUtil.LyricUtilPackage
-import `fun`.upup.musicfree.mp3Util.Mp3UtilPackage
-import `fun`.upup.musicfree.utils.UtilsPackage
+import com.shukhra.music.lyricUtil.LyricUtilPackage
+import com.shukhra.music.mp3Util.Mp3UtilPackage
+import com.shukhra.music.utils.UtilsPackage
 
 class MainApplication : Application(), ReactApplication {
 
