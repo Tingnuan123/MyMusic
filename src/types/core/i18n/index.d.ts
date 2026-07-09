@@ -65,7 +65,10 @@ export interface ILanguageData {
     "home.localMusic": string; // 本地音乐
     "home.title": string; // 我的音乐
     "home.openSidebar.a11y": string; // 打开侧边栏
+    "home.recentPlays": string; // 最近播放
+    "home.myFavorites": string; // 我的收藏
     "home.myPlaylists": string; // 我的歌单
+    "home.myPlaylistsHint": string; // 我的歌单提示
     "home.starredPlaylists": string; // 我喜欢的歌单
     "home.newPlaylist.a11y": string; // 新建歌单
     "home.importPlaylist.a11y": string; // 导入歌单
@@ -278,6 +281,9 @@ export interface ILanguageData {
     "backupAndResume.resumeMode.append": string; // 附加
     "backupAndResume.resumeMode.overwrite-default": string; // 覆盖（默认）
     "backupAndResume.resumeMode.overwrite": string; // 覆盖
+    "settings.aboutShukhraMusic": string; // 关于 Shukhra Music
+    "musicDetail.titlePlaceholder": string; // 音乐详情标题占位
+    "musicDetail.unknownArtist": string; // 未知歌手
 
     // 基本设置相关
     "basicSettings.common": string; // 通用

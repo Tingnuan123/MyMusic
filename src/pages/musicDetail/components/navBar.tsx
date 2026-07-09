@@ -8,10 +8,14 @@ import Share from "react-native-share";
 import { B64Asset } from "@/constants/assetsConst";
 import IconButton from "@/components/base/iconButton";
 import { useCurrentMusic } from "@/core/trackPlayer";
+import { useI18N } from "@/core/i18n";
 
 export default function NavBar() {
     const navigation = useNavigation();
     const musicItem = useCurrentMusic();
+    const { t } = useI18N();
+    const title = musicItem?.title || t("musicDetail.titlePlaceholder");
+    const artist = musicItem?.artist || t("musicDetail.unknownArtist");
     // const {showShare} = useShare();
 
     return (
@@ -27,11 +31,11 @@ export default function NavBar() {
             />
             <View style={styles.headerContent}>
                 <Text numberOfLines={1} style={styles.headerTitleText}>
-                    {musicItem?.title ?? "--"}
+                    {title}
                 </Text>
                 <View style={styles.headerDesc}>
                     <Text style={styles.headerArtistText} numberOfLines={1}>
-                        {musicItem?.artist}
+                        {artist}
                     </Text>
                     {musicItem?.platform ? (
                         <Tag
