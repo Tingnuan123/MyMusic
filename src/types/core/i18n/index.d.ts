@@ -63,6 +63,7 @@ export interface ILanguageData {
     "home.topList": string; // 榜单
     "home.playHistory": string; // 播放历史
     "home.localMusic": string; // 本地音乐
+    "home.title": string; // 我的音乐
     "home.openSidebar.a11y": string; // 打开侧边栏
     "home.myPlaylists": string; // 我的歌单
     "home.starredPlaylists": string; // 我喜欢的歌单

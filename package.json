@@ -1,5 +1,5 @@
 {
-  "name": "MusicFree",
+  "name": "shukhra-music",
   "version": "0.6.2",
   "private": true,
   "license": "AGPL",
@@ -100,6 +100,7 @@
     "@types/crypto-js": "^4.2.2",
     "@types/he": "^1.2.3",
     "@types/lodash.shuffle": "^4.2.9",
+    "@types/node": "^22.1.0",
     "@types/object-path": "^0.11.4",
     "@types/path-browserify": "^1.0.2",
     "@types/qs": "^6.9.15",
@@ -130,6 +131,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/maotoumao/MusicFree.git"
+    "url": "git+https://github.com/Tingnuan123/MyMusic.git"
   }
 }

@@ -1,4 +1,4 @@
-package `fun`.upup.musicfree.utils
+package com.shukhra.music.utils
 
 import android.view.View
 import com.facebook.react.ReactPackage

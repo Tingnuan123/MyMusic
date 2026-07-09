@@ -71,9 +71,10 @@ interface IBackgroundInfo {
 
 const themeStore = new GlobalState(darkTheme);
 const backgroundStore = new GlobalState<IBackgroundInfo | null>(null);
+const DEFAULT_THEME_ID = "p-dark";
 
 function setup() {
-    const currentTheme = Config.getConfig("theme.selectedTheme") ?? "p-dark";
+    const currentTheme = Config.getConfig("theme.selectedTheme") ?? DEFAULT_THEME_ID;
 
     if (currentTheme === "p-dark") {
         themeStore.setValue(darkTheme);

@@ -1,4 +1,4 @@
-package `fun`.upup.musicfree.lyricUtil
+package com.shukhra.music.mp3Util
 
 import android.view.View
 import com.facebook.react.ReactPackage
@@ -7,7 +7,7 @@ import com.facebook.react.bridge.ReactApplicationContext
 import com.facebook.react.uimanager.ReactShadowNode
 import com.facebook.react.uimanager.ViewManager
 
-class LyricUtilPackage : ReactPackage {
+class Mp3UtilPackage : ReactPackage {
 
     override fun createViewManagers(
         reactContext: ReactApplicationContext
@@ -15,5 +15,5 @@ class LyricUtilPackage : ReactPackage {
 
     override fun createNativeModules(
         reactContext: ReactApplicationContext
-    ): MutableList<NativeModule> = listOf(LyricUtilModule(reactContext)).toMutableList()
+    ): MutableList<NativeModule> = listOf(Mp3UtilModule(reactContext)).toMutableList()
 }
